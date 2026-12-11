@@ -1,0 +1,347 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_01",
+      "name": "Victoria Vance (Administrator)",
+      "email": "admin@plotview.internal",
+      "passwordHash": "$2b$10$FnWYhpi/t5N3GSv4agGXv.oG8K9zi.7g0WXBjVY4iuSFyjxLwFOEq",
+      "role": "admin",
+      "phone": "+91 98765 01928",
+      "createdAt": "2026-09-29T15:40:24.544Z",
+      "updatedAt": "2026-09-29T15:40:24.544Z"
+    },
+    {
+      "id": "usr_dealer_01",
+      "name": "Marcus Sterling (Senior Sales Dealer)",
+      "email": "dealer@plotview.internal",
+      "passwordHash": "$2b$10$yKmWMrWlz10TrgetYEtCHOu5ctVqA/bRccGr8SvffigxC2usIEb0q",
+      "role": "dealer",
+      "phone": "+91 98765 04822",
+      "createdAt": "2026-10-04T15:40:24.652Z",
+      "updatedAt": "2026-10-04T15:40:24.652Z"
+    },
+    {
+      "id": "usr_cust_01",
+      "name": "Rohan Sharma (Property Buyer)",
+      "email": "customer@plotview.internal",
+      "passwordHash": "$2b$10$S1H73b6gYvAqHMToUuvDgeUfjvFudrEvZM58AqIbjY1qBSM2EqoA.",
+      "role": "customer",
+      "phone": "+91 98765 09941",
+      "createdAt": "2026-10-09T15:40:24.771Z",
+      "updatedAt": "2026-10-09T15:40:24.771Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_colony",
+      "name": "Colony Layout",
+      "code": "CLNY-01",
+      "description": "Master colony blueprint layout for demarcated residential and commercial plots.",
+      "location": "Colony Site",
+      "totalAreaSqFt": 0,
+      "unit": "sq_yd",
+      "baseRatePerUnit": 25000,
+      "totalPlots": 2,
+      "svgLayoutWidth": 1200,
+      "svgLayoutHeight": 800,
+      "status": "active",
+      "createdAt": "2026-10-29T15:40:24.771Z",
+      "updatedAt": "2026-10-29T15:40:24.771Z"
+    }
+  ],
+  "plots": [
+    {
+      "id": "plot_mwmkvxsk_5d6f5cf13c4b9931",
+      "plotNumber": "A-01",
+      "projectId": "proj_colony",
+      "sector": "Colony Layout",
+      "dimensions": {
+        "lengthFt": 121,
+        "widthFt": 154
+      },
+      "areaSqFt": 18634,
+      "areaSqYd": 2070.4,
+      "areaSqM": 1731.2,
+      "displayUnit": "sq_yd",
+      "askingPrice": 51760000,
+      "ratePerUnit": 25000,
+      "status": "reserved",
+      "facing": "North",
+      "geometry": {
+        "type": "polygon",
+        "points": "116,93 347,93 347,275 116,275"
+      },
+      "notes": "Created via Map Studio (sample_img)",
+      "isArchived": false,
+      "createdBy": "usr_admin_01",
+      "updatedBy": "usr_admin_01",
+      "createdAt": "2026-11-18T20:33:03.188Z",
+      "updatedAt": "2026-11-18T20:33:12.905Z"
+    },
+    {
+      "id": "plot_mwmkw3kb_77a2f1d8fe1ca46f",
+      "plotNumber": "A-02",
+      "projectId": "proj_colony",
+      "sector": "Colony Layout",
+      "dimensions": {
+        "lengthFt": 123,
+        "widthFt": 143
+      },
+      "areaSqFt": 17589,
+      "areaSqYd": 1954.3,
+      "areaSqM": 1634.1,
+      "displayUnit": "sq_yd",
+      "askingPrice": 48857500,
+      "ratePerUnit": 25000,
+      "status": "sold",
+      "facing": "North",
+      "geometry": {
+        "type": "polygon",
+        "points": "612,95 826,95 826,280 612,280"
+      },
+      "notes": "Created via Map Studio (sample_img)",
+      "isArchived": false,
+      "createdBy": "usr_admin_01",
+      "updatedBy": "usr_admin_01",
+      "createdAt": "2026-11-18T20:33:10.667Z",
+      "updatedAt": "2026-11-18T20:33:12.905Z"
+    }
+  ],
+  "customers": [],
+  "enquiries": [],
+  "bookings": [],
+  "payments": [],
+  "auditLogs": [
+    {
+      "id": "log_mwmkw9ao_23b6a071e4fb3728",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "LAYOUT_UPDATED",
+      "entityType": "layout",
+      "entityId": "layout_mvuv2mw8_02d0c28df7f58562",
+      "details": "Updated Map Studio layout \"sample_img\" (Colony: N/A, 3 plots total)",
+      "timestamp": "2026-11-18T20:33:18.096Z"
+    },
+    {
+      "id": "log_mwmkw5ah_8a50696f4e019ca5",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "LAYOUT_SYNCED_INVENTORY",
+      "entityType": "layout",
+      "entityId": "layout_mvuv2mw8_02d0c28df7f58562",
+      "details": "Synchronized layout \"sample_img\" to inventory: 0 created, 2 updated",
+      "timestamp": "2026-11-18T20:33:12.905Z"
+    },
+    {
+      "id": "log_mwmkw59f_cb417449a39dba3f",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "LAYOUT_UPDATED",
+      "entityType": "layout",
+      "entityId": "layout_mvuv2mw8_02d0c28df7f58562",
+      "details": "Updated Map Studio layout \"sample_img\" (Colony: N/A, 2 plots total)",
+      "timestamp": "2026-11-18T20:33:12.867Z"
+    },
+    {
+      "id": "log_mwmkw3kb_d45008d8873891ce",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "LAYOUT_SYNCED_INVENTORY",
+      "entityType": "layout",
+      "entityId": "layout_mvuv2mw8_02d0c28df7f58562",
+      "details": "Synchronized layout \"sample_img\" to inventory: 1 created, 1 updated",
+      "timestamp": "2026-11-18T20:33:10.667Z"
+    },
+    {
+      "id": "log_mwmkw3js_db0ea018c517c41e",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "LAYOUT_UPDATED",
+      "entityType": "layout",
+      "entityId": "layout_mvuv2mw8_02d0c28df7f58562",
+      "details": "Updated Map Studio layout \"sample_img\" (Colony: N/A, 2 plots total)",
+      "timestamp": "2026-11-18T20:33:10.648Z"
+    },
+    {
+      "id": "log_mwmkw03f_5929e5459be5346c",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "LAYOUT_SYNCED_INVENTORY",
+      "entityType": "layout",
+      "entityId": "layout_mvuv2mw8_02d0c28df7f58562",
+      "details": "Synchronized layout \"sample_img\" to inventory: 0 created, 1 updated",
+      "timestamp": "2026-11-18T20:33:06.171Z"
+    },
+    {
+      "id": "log_mwmkw02s_4674e6f17bcf9093",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "LAYOUT_UPDATED",
+      "entityType": "layout",
+      "entityId": "layout_mvuv2mw8_02d0c28df7f58562",
+      "details": "Updated Map Studio layout \"sample_img\" (Colony: N/A, 1 plots total)",
+      "timestamp": "2026-11-18T20:33:06.148Z"
+    },
+    {
+      "id": "log_mwmkvxsk_cefe1a83e40dd5ff",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "LAYOUT_SYNCED_INVENTORY",
+      "entityType": "layout",
+      "entityId": "layout_mvuv2mw8_02d0c28df7f58562",
+      "details": "Synchronized layout \"sample_img\" to inventory: 1 created, 0 updated",
+      "timestamp": "2026-11-18T20:33:03.188Z"
+    },
+    {
+      "id": "log_mwmkvxrx_84113e450ae4925b",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "LAYOUT_UPDATED",
+      "entityType": "layout",
+      "entityId": "layout_mvuv2mw8_02d0c28df7f58562",
+      "details": "Updated Map Studio layout \"sample_img\" (Colony: N/A, 1 plots total)",
+      "timestamp": "2026-11-18T20:33:03.165Z"
+    },
+    {
+      "id": "log_mvuv3l9r_c75270307cbca020",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "LAYOUT_UPDATED",
+      "entityType": "layout",
+      "entityId": "layout_mvuv2mw8_02d0c28df7f58562",
+      "details": "Updated Map Studio layout \"sample_img\" (0 plots total)",
+      "timestamp": "2026-10-30T11:01:23.439Z"
+    },
+    {
+      "id": "log_mvuv2mw8_c8972ecb51965a41",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "LAYOUT_CREATED",
+      "entityType": "layout",
+      "entityId": "layout_mvuv2mw8_02d0c28df7f58562",
+      "details": "Created Map Studio layout \"sample_img\" with 0 demarcated plots",
+      "timestamp": "2026-10-30T11:00:38.888Z"
+    },
+    {
+      "id": "log_mvtpmkar_bfdedc7eb008dd9e",
+      "actorId": "usr_admin_01",
+      "actorName": "Victoria Vance (Administrator)",
+      "actorRole": "admin",
+      "action": "DEMO_DATA_CLEARED",
+      "entityType": "setting",
+      "entityId": "system",
+      "details": "Cleared demo plots, layouts, and bookings. Initialized clean inventory.",
+      "timestamp": "2026-10-29T15:40:24.771Z"
+    }
+  ],
+  "layouts": [
+    {
+      "name": "sample_img",
+      "description": "",
+      "projectId": "proj_colony",
+      "mapImage": {
+        "url": "/uploads/migrated_layout_mvuv2mw8_02d0c28df7f58562_1793358539964.png",
+        "originalFileName": "sample_img.png",
+        "fileType": "image/png",
+        "width": 1415,
+        "height": 1111
+      },
+      "canvasWidth": 1415,
+      "canvasHeight": 1111,
+      "plots": [
+        {
+          "plotNumber": "A-01",
+          "sector": "Colony Layout",
+          "geometry": {
+            "type": "rect",
+            "x": 116,
+            "y": 93,
+            "width": 231,
+            "height": 182
+          },
+          "dimensions": {
+            "lengthFt": 121,
+            "widthFt": 154
+          },
+          "areaSqFt": 18634,
+          "areaSqYd": 2070.4,
+          "askingPrice": 51760000,
+          "ratePerUnit": 25000,
+          "status": "reserved",
+          "facing": "North"
+        },
+        {
+          "plotNumber": "A-02",
+          "sector": "Colony Layout",
+          "geometry": {
+            "type": "rect",
+            "x": 612,
+            "y": 95,
+            "width": 214,
+            "height": 185
+          },
+          "dimensions": {
+            "lengthFt": 123,
+            "widthFt": 143
+          },
+          "areaSqFt": 17589,
+          "areaSqYd": 1954.3,
+          "askingPrice": 48857500,
+          "ratePerUnit": 25000,
+          "status": "sold",
+          "facing": "North"
+        },
+        {
+          "plotNumber": "A-03",
+          "sector": "Colony Layout",
+          "geometry": {
+            "type": "rect",
+            "x": 787,
+            "y": 715,
+            "width": 162,
+            "height": 180
+          },
+          "dimensions": {
+            "lengthFt": 120,
+            "widthFt": 108
+          },
+          "areaSqFt": 12960,
+          "areaSqYd": 1440,
+          "askingPrice": 36000000,
+          "ratePerUnit": 25000,
+          "status": "available",
+          "facing": "North"
+        }
+      ],
+      "id": "layout_mvuv2mw8_02d0c28df7f58562",
+      "projectName": "Colony Layout",
+      "createdBy": "usr_admin_01",
+      "updatedBy": "usr_admin_01",
+      "createdAt": "2026-10-30T11:00:38.888Z",
+      "updatedAt": "2026-11-18T20:33:18.096Z"
+    }
+  ],
+  "settings": {
+    "companyName": "Apex Lands & Infrastructure Developers",
+    "companyAddress": "Plot 42, Cyber Gateway Boulevard, Sector 84, Gurugram, Haryana - 122004",
+    "companyPhone": "+91 98765 43210",
+    "companyEmail": "contact@apexlands.in",
+    "currencySymbol": "₹",
+    "preferredUnit": "sq_yd",
+    "defaultReservationValidityDays": 14,
+    "receiptPrefix": "PV-REC-",
+    "bookingPrefix": "PV-BKG-",
+    "termsAndConditions": "1. Plot reservation is valid for 14 days from issuance.\n2. Balance must be cleared before registration deed execution.\n3. PlotView is an administrative inventory and booking tracking system."
+  }
+}

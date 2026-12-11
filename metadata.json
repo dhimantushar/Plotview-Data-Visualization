@@ -1,0 +1,6 @@
+{
+  "name": "PlotView — Digital Plot Visualization & Management System",
+  "description": "Interactive digital real estate plot visualization and management system for site layouts, plot availability, booking workflows, customer tracking, payments, receipts, and audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
